@@ -10,7 +10,7 @@
 
 ## 這個專案在展示什麼
 
-我的主力是 **Next.js / Node.js**（另一個 YEMS 專案，真實補習班已上線使用）。
+我的主力是 **Next.js / Node.js**（YEMS 先以 Next.js + Supabase 完成，為示範作品，資料虛構）。
 這個 repo 是我用 **AI-assisted development（Claude Code）從零學 Laravel**、在數天內完成的 PHP 版本，
 **忠實復刻** YEMS 的資料模型與商業邏輯（13 張資料表、報名級點數、刷卡扣點、家長 Portal），
 用來證明：**後端系統設計能力是跨語言的，換一個生態我也能快速交付可維護的產品。**
